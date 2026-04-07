@@ -1,0 +1,60 @@
+
+        body 
+        {
+            background-color: #8e0c47;
+            color: #000000;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif ;
+            background-image: url("/img/moda.jpg" );
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed; /*  fondo quede fijo mientras haces scroll  */
+            height: 100vh; /*hace que el fondo ocupe toda la pantalla, como en la página que mostraste.*/
+      
+
+        }
+       /* h1 
+        {
+            color: pink;
+            text-decoration: dashed; /* underline es un subrayado*/
+        /*}
+       /* h2
+        {
+            color: aqua;
+            border: 1px solid white; 
+        }
+
+        #titulo 
+        {
+            color: aqua;
+        
+        }
+
+        .tituloGeneral 
+        {
+            color: blueviolet;
+        }
+            */
+        nav
+        {
+            display: flex;
+        }
+
+        h1
+        {
+            color:rgb(255, 80, 223);
+            text-decoration:dashed ;
+            font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+            text-align: center;
+            
+        }
+
+        h2 
+        {
+            color: rgb(61, 2, 50);
+        }
+
+        li
+        {
+            display: flex;
+        }
